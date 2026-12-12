@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 08:27:28,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
+2026-12-12 10:58:36,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
 
 📺央视频道,#genre#
 
@@ -9,10 +9,6 @@
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
 
 ☘️广东频道,#genre#
-江门侨乡生活,http://125.89.163.44:8888/udp/239.77.0.202:5146
-汕头文旅,http://125.89.163.44:8888/udp/239.77.1.132:5146
-茂名综合,http://125.89.163.44:8888/udp/239.77.0.206:5146
-茂名公共,http://125.89.163.44:8888/udp/239.77.0.207:5146
 
 🌊港澳,#genre#
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
@@ -21,13 +17,6 @@ TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 🌊台湾,#genre#
 
 🎬电影频道,#genre#
-CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
-CHC高清电影,http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv
-CHC高清电影,http://api3.52tb.xyz/info?id=221&token=20221127jxwhhemby
-CHC高清电影,http://api2.52tb.xyz/info?id=221&token=20230218qkyjia
-CHC高清电影,rtsp://115.153.247.80/PLTV/88888888/224/3221226990/86128784.smil
-CHC高清电影,rtsp://115.153.230.145/PLTV/88888888/224/3221226990/86128784.smil
-CHC高清电影,rtsp://115.153.222.112:554/PLTV/88888888/224/3221226990/86128784.smil
 
 🪁动画频道,#genre#
 少儿动画,rtsp://118.212.169.207:554/PLTV/88888888/224/3221227318/10000100000000060000000001945936_0.smil
